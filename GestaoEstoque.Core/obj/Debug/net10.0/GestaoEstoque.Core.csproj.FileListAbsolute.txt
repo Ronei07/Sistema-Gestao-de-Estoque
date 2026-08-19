@@ -1,0 +1,11 @@
+C:\Users\UFJF\GestaoEstoque\GestaoEstoque.Core\bin\Debug\net10.0\GestaoEstoque.Core.deps.json
+C:\Users\UFJF\GestaoEstoque\GestaoEstoque.Core\bin\Debug\net10.0\GestaoEstoque.Core.dll
+C:\Users\UFJF\GestaoEstoque\GestaoEstoque.Core\bin\Debug\net10.0\GestaoEstoque.Core.pdb
+C:\Users\UFJF\GestaoEstoque\GestaoEstoque.Core\obj\Debug\net10.0\GestaoEstoque.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\UFJF\GestaoEstoque\GestaoEstoque.Core\obj\Debug\net10.0\GestaoEstoque.Core.AssemblyInfoInputs.cache
+C:\Users\UFJF\GestaoEstoque\GestaoEstoque.Core\obj\Debug\net10.0\GestaoEstoque.Core.AssemblyInfo.cs
+C:\Users\UFJF\GestaoEstoque\GestaoEstoque.Core\obj\Debug\net10.0\GestaoEstoque.Core.csproj.CoreCompileInputs.cache
+C:\Users\UFJF\GestaoEstoque\GestaoEstoque.Core\obj\Debug\net10.0\GestaoEstoque.Core.dll
+C:\Users\UFJF\GestaoEstoque\GestaoEstoque.Core\obj\Debug\net10.0\refint\GestaoEstoque.Core.dll
+C:\Users\UFJF\GestaoEstoque\GestaoEstoque.Core\obj\Debug\net10.0\GestaoEstoque.Core.pdb
+C:\Users\UFJF\GestaoEstoque\GestaoEstoque.Core\obj\Debug\net10.0\ref\GestaoEstoque.Core.dll
